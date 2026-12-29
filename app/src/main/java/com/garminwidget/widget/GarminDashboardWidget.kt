@@ -380,7 +380,7 @@ class RefreshWidgetAction : ActionCallback {
         glanceId: GlanceId,
         parameters: ActionParameters,
     ) {
-        GarminRepository(context).refresh()
+        GarminRepository(context).refreshDashboard()
         GarminDashboardWidget().updateAll(context)
     }
 }
