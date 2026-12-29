@@ -58,8 +58,8 @@ class GarminDashboardWidget : GlanceAppWidget() {
         private val UNFOLDED_WIDE = DpSize(520.dp, 180.dp)   // ~8x2 / 6x2 unfolded
         private val UNFOLDED_LARGE = DpSize(520.dp, 260.dp)  // ~8x3 / 8x4 unfolded
 
-        private val BgOuter = Color(0xFF0E131B)
-        private val BgTile = Color(0xFF171F2C)
+        private val BgOuter = Color(0x05060A14)
+        private val BgTile = Color(0x050C1220)
         private val TextPrimary = Color(0xFFF1F5F9)
         private val TextMuted = Color(0xFF94A3B8)
         private val AccentBlue = Color(0xFF38BDF8)
